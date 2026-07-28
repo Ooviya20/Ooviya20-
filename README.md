@@ -36,8 +36,8 @@ I'm a Computer Science graduate currently learning Java Full Stack Development. 
   - Polymorphism
   - Abstraction
   - Encapsulation
-- Pattern Programs
-- Logical Programs
+- Exception Handling
+- Multi threaded 
 
 ## 📂 Projects
 - Online Book Shop Website (HTML & CSS)
